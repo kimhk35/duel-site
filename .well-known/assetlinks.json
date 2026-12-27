@@ -1,0 +1,10 @@
+[
+ {
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "kr.mathmckay.duel",
+   "sha256_cert_fingerprints": ["A6:49:50:23:3E:91:E0:F8:72:B8:0A:0E:EC:5C:D2:D9:F1:E9:03:3A:CD:6D:70:4D:48:67:62:D9:AC:24:AC:74"]
+  }
+ }
+]
